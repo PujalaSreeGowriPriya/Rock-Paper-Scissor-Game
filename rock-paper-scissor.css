@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+  
+}
+h1{
+    font-size: 46px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 200;
+    line-height: 2;
+    text-align: center;
+    color: rgb(112, 30, 98);
+    margin-top: 6px;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+   margin-top: 30px;
+    
+}
+.choice{
+    height: 300px;
+    width: 300px;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+.choice:hover{
+     transform: scale(1.1);
+}
+img{
+    height: 100%;
+    width: 100%;
+}
+h2{
+    color: rgb(77, 24, 68);
+    font-size: 25px;
+}
+p{
+    color: black;
+    font-weight: bold;
+    font-size: 25px;
+}
+.scores{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 70px;
+}
+.user-score{
+    font-size: 22px;
+    font-weight: 200;
+    text-align: center;
+     margin-top: 10px;
+    border: 1px solid black;
+    border-radius: 3px;
+    width: 50%;
+    margin-left: 25%;
+}
+.comp-score{
+    font-size: 22px;
+    font-weight: 200;
+    text-align: center;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+    width: 50%;
+    margin-left: 25%;
+}
+.restart{
+    color:black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color:  rgb(255, 255, 255);
+    color: rgb(77, 24, 68);
+    font-size: 22px;
+    font-weight: 500;
+    border-radius: 3px;
+    width: 120px;
+    height: 35px;
+    margin-top: 60px;
+    text-align: center;
+}
+.draw{
+    font-size: 28px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 20px;
+}
